@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vccp-burgundy: #7c1d1d;
+  --color-vccp-gold: #f4d35e;
+  --color-vccp-cream: #f7f1e3;
+  --color-vccp-ink: #1a1a1a;
+  --color-vccp-leather: #5c3a21;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background-color: var(--color-vccp-cream);
+  color: var(--color-vccp-ink);
+}
+
+html, body, #root {
+  min-height: 100%;
+}
